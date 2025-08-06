@@ -1,0 +1,12 @@
+# ---- build artefacts ----
+*.o
+*.out
+a.out
+
+# ---- editor settings ----
+.vscode/
+.idea/
+
+# ---- OS litter ----
+.DS_Store
+Thumbs.db
